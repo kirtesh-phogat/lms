@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EduCampus · Home</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar" role="navigation" aria-label="Main Navigation">
+  <div class="container inner">
+    <a class="brand" href="index.html" aria-label="EduCampus Home">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="6" y="8" width="36" height="28" rx="6"></rect><path d="M6 18h36"></path></svg>
+      <div><strong>EduCampus</strong><br><small class="muted">Institute of Technology</small></div>
+    </a>
+    <div style="display:flex;gap:10px;align-items:center;">
+      <button id="menu-toggle" onclick="toggleMenu()" aria-expanded="false" aria-controls="main-menu">☰</button>
+      <div class="nav-links" id="main-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="timetable.html">Timetable</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<main>
+
+<section class="hero container reveal">
+  <div>
+    <h1 class="lead">Empowering students to build the future.</h1>
+    <p class="lead-sub">World-class faculty, industry-aligned curriculum, and a campus that fosters innovation — learn, build, and launch your career at EduCampus.</p>
+    <div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap;">
+      <a class="btn primary" href="courses.html">Explore Courses</a>
+      <a class="btn" href="timetable.html">Download Timetable</a>
+      <a class="btn ghost" href="contact.html">Get in touch</a>
+    </div>
+  </div>
+</section>
+<section class="section container reveal" style="margin-top:20px;">
+  <div class="grid grid-3">
+    <div class="card">
+      <h3>Admissions 2025</h3>
+      <p class="muted">Applications open for undergraduate and postgraduate programs. Scholarships available for meritorious students.</p>
+    </div>
+    <div class="card">
+      <h3>Placement Highlights</h3>
+      <p class="muted">Top recruiters: Google, TCS, Infosys, Accenture. Highest package: ₹32 LPA · Average: ₹7.8 LPA</p>
+    </div>
+    <div class="card">
+      <h3>Research & Innovation</h3>
+      <p class="muted">Multiple funded research labs, industry partnerships, and incubation support for startups.</p>
+    </div>
+  </div>
+</section>
+<section class="section container reveal" style="margin-top:20px;">
+  <h2>Campus Gallery</h2>
+  <div class="slideshow card" aria-roledescription="carousel">
+    <img src="https://picsum.photos/seed/edu1/1200/800" alt="Campus image 1">
+    <img src="https://picsum.photos/seed/edu2/1200/800" alt="Campus image 2">
+    <img src="https://picsum.photos/seed/edu3/1200/800" alt="Campus image 3">
+    <div class="controls">
+      <button class="icon-btn" onclick="prevSlide()" aria-label="Previous image">◀</button>
+      <button class="icon-btn" onclick="nextSlide()" aria-label="Next image">▶</button>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <strong>EduCampus Institute</strong>
+        <p class="muted" style="margin-top:6px;">Leading institute for engineering and management. Committed to excellence in education and research.</p>
+        <p style="margin-top:10px;"><small class="muted">Address:</small><br> Knowledge Park, City — 123456 · Phone: +91-9876543210</p>
+      </div>
+      <div>
+        <strong>Quick Links</strong>
+        <ul style="margin-top:8px; list-style:none; padding-left:0;">
+          <li><a href="about.html">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="timetable.html">Timetable</a></li>
+        </ul>
+      </div>
+      <div>
+        <strong>Connect</strong>
+        <ul style="margin-top:8px; list-style:none; padding-left:0;">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">YouTube</a></li>
+          <li><a href="#">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <p style="margin-top:14px;" class="muted">© <span id="yr"></span> EduCampus · All rights reserved.</p>
+  </div>
+</footer>
+<button id="theme-toggle" onclick="toggleTheme()" title="Toggle theme">🌓</button>
+<button id="to-top" onclick="scrollToTop()" title="Back to top">↑</button>
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+<script src="script.js"></script>
+</body></html>

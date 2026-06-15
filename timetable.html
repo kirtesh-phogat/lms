@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EduCampus · Timetable</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar" role="navigation" aria-label="Main Navigation">
+  <div class="container inner">
+    <a class="brand" href="index.html" aria-label="EduCampus Home">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="6" y="8" width="36" height="28" rx="6"></rect><path d="M6 18h36"></path></svg>
+      <div><strong>EduCampus</strong><br><small class="muted">Institute of Technology</small></div>
+    </a>
+    <div style="display:flex;gap:10px;align-items:center;">
+      <button id="menu-toggle" onclick="toggleMenu()" aria-expanded="false" aria-controls="main-menu">☰</button>
+      <div class="nav-links" id="main-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="timetable.html">Timetable</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<main>
+
+<section class="section container reveal">
+  <div style="display:flex;justify-content:space-between;gap:12px;align-items:center;">
+    <div>
+      <h2>Timetables</h2>
+      <p class="muted">Official timetables for each department. Click download to save as PDF.</p>
+    </div>
+    <div style="display:flex;gap:8px;">
+      <a class="btn primary" href="timetable_cse.pdf" download>Download CSE Timetable (PDF)</a>
+      <a class="btn ghost" href="timetable_ece.pdf" download>Download ECE Timetable (PDF)</a>
+    </div>
+  </div>
+  <div style="margin-top:14px;" class="table-wrap card">
+    <table aria-label="Sample weekly timetable">
+      <thead><tr><th>Day</th><th>9-10</th><th>10-11</th><th>11-12</th><th>12-1</th><th>1-2</th><th>2-3</th></tr></thead>
+      <tbody>
+        <tr><td>Mon</td><td>DBMS</td><td>DBMS Lab</td><td>Maths</td><td>Break</td><td>OS</td><td>Sports</td></tr>
+        <tr><td>Tue</td><td>DSA</td><td>DSA</td><td>Maths</td><td>Break</td><td>OS</td><td>Library</td></tr>
+        <tr><td>Wed</td><td>OS Lab</td><td>Comm</td><td>DBMS</td><td>Break</td><td>DSA</td><td>Club</td></tr>
+        <tr><td>Thu</td><td>Maths</td><td>DBMS</td><td>Elective</td><td>Break</td><td>Elective</td><td>Sports</td></tr>
+        <tr><td>Fri</td><td>DSA</td><td>Placement</td><td>Seminar</td><td>Break</td><td>Project</td><td>Lab</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <strong>EduCampus Institute</strong>
+        <p class="muted" style="margin-top:6px;">Leading institute for engineering and management. Committed to excellence in education and research.</p>
+        <p style="margin-top:10px;"><small class="muted">Address:</small><br> Knowledge Park, City — 123456 · Phone: +91-9876543210</p>
+      </div>
+      <div>
+        <strong>Quick Links</strong>
+        <ul style="margin-top:8px; list-style:none; padding-left:0;">
+          <li><a href="about.html">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="timetable.html">Timetable</a></li>
+        </ul>
+      </div>
+      <div>
+        <strong>Connect</strong>
+        <ul style="margin-top:8px; list-style:none; padding-left:0;">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">YouTube</a></li>
+          <li><a href="#">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <p style="margin-top:14px;" class="muted">© <span id="yr"></span> EduCampus · All rights reserved.</p>
+  </div>
+</footer>
+<button id="theme-toggle" onclick="toggleTheme()" title="Toggle theme">🌓</button>
+<button id="to-top" onclick="scrollToTop()" title="Back to top">↑</button>
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+<script src="script.js"></script>
+</body></html>

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EduCampus · Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar" role="navigation" aria-label="Main Navigation">
+  <div class="container inner">
+    <a class="brand" href="index.html" aria-label="EduCampus Home">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="6" y="8" width="36" height="28" rx="6"></rect><path d="M6 18h36"></path></svg>
+      <div><strong>EduCampus</strong><br><small class="muted">Institute of Technology</small></div>
+    </a>
+    <div style="display:flex;gap:10px;align-items:center;">
+      <button id="menu-toggle" onclick="toggleMenu()" aria-expanded="false" aria-controls="main-menu">☰</button>
+      <div class="nav-links" id="main-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="timetable.html">Timetable</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<main>
+
+<section class="section container reveal">
+  <h2>Gallery</h2>
+  <p class="muted">Browse campus life, labs, and events.</p>
+  <div style="margin-top:12px;" class="grid grid-3">
+    <div class="card">
+      <div class="slideshow" aria-roledescription="carousel">
+        <img src="https://picsum.photos/seed/gallery1/1200/800" alt="Gallery image 1">
+        <img src="https://picsum.photos/seed/gallery2/1200/800" alt="Gallery image 2">
+        <img src="https://picsum.photos/seed/gallery3/1200/800" alt="Gallery image 3">
+        <div class="controls">
+          <button class="icon-btn" onclick="prevSlide()" aria-label="Previous">◀</button>
+          <button class="icon-btn" onclick="nextSlide()" aria-label="Next">▶</button>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <h4>Events</h4>
+      <p class="muted">Workshops, seminars, and student fests captured on campus.</p>
+      <div style="margin-top:10px;">
+        <img src="https://picsum.photos/seed/event1/400/250" style="width:100%;height:120px;object-fit:cover;border-radius:8px;margin-bottom:8px;">
+        <img src="https://picsum.photos/seed/event2/400/250" style="width:100%;height:120px;object-fit:cover;border-radius:8px;">
+      </div>
+    </div>
+    <div class="card">
+      <h4>Labs & Makerspace</h4>
+      <p class="muted">State-of-the-art labs with industry-grade equipment.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <strong>EduCampus Institute</strong>
+        <p class="muted" style="margin-top:6px;">Leading institute for engineering and management. Committed to excellence in education and research.</p>
+        <p style="margin-top:10px;"><small class="muted">Address:</small><br> Knowledge Park, City — 123456 · Phone: +91-9876543210</p>
+      </div>
+      <div>
+        <strong>Quick Links</strong>
+        <ul style="margin-top:8px; list-style:none; padding-left:0;">
+          <li><a href="about.html">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="timetable.html">Timetable</a></li>
+        </ul>
+      </div>
+      <div>
+        <strong>Connect</strong>
+        <ul style="margin-top:8px; list-style:none; padding-left:0;">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">YouTube</a></li>
+          <li><a href="#">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <p style="margin-top:14px;" class="muted">© <span id="yr"></span> EduCampus · All rights reserved.</p>
+  </div>
+</footer>
+<button id="theme-toggle" onclick="toggleTheme()" title="Toggle theme">🌓</button>
+<button id="to-top" onclick="scrollToTop()" title="Back to top">↑</button>
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+<script src="script.js"></script>
+</body></html>
